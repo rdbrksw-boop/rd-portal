@@ -1,65 +1,185 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RD-Portal</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Startseite RD-Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-<style>
-body {
-    font-family: Arial, sans-serif;
-    background: #f5f5f5;
-    margin: 0;
-    text-align: center;
-}
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #efefef;
+      color: #222;
+    }
 
-h1 {
-    margin: 20px;
-}
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #efefef;
+      min-height: 100vh;
+      padding-bottom: 40px;
+    }
 
-.container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
+    .header {
+      width: 100%;
+      height: 60px;
+      background: linear-gradient(to bottom, #e8d6d6 0%, #f4ecec 55%, #efefef 100%);
+    }
 
-.button {
-    width: 160px;
-    height: 160px;
-    margin: 12px;
-    background: white;
-    border-radius: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    overflow: hidden;
-}
+    h1 {
+      margin: 0;
+      padding: 26px 20px 10px;
+      text-align: center;
+      font-size: 34px;
+      font-weight: 700;
+    }
 
-.button img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-</style>
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(180px, 1fr));
+      gap: 42px 36px;
+      justify-items: center;
+      padding: 30px 40px 20px;
+    }
+
+    .tile {
+      width: 100%;
+      max-width: 230px;
+      text-decoration: none;
+      color: #222;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .tile img {
+      width: 180px;
+      height: 180px;
+      object-fit: contain;
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .tile-label {
+      font-size: 18px;
+      line-height: 1.35;
+      font-weight: 500;
+      min-height: 48px;
+    }
+
+    .footer-note {
+      max-width: 860px;
+      margin: 30px auto 0;
+      padding: 0 24px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #333;
+    }
+
+    .footer-note p {
+      margin: 0 0 12px;
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(2, minmax(180px, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      h1 {
+        font-size: 28px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 24px 20px 10px;
+      }
+
+      .tile img {
+        width: 160px;
+        height: 160px;
+      }
+
+      .tile-label {
+        font-size: 24px;
+        min-height: auto;
+      }
+
+      .footer-note {
+        font-size: 13px;
+      }
+    }
+  </style>
 </head>
-
 <body>
+  <div class="page">
+    <div class="header"></div>
 
-<h1>RD-Portal</h1>
+    <h1>Startseite RD-Portal</h1>
 
-<div class="container">
+    <div class="grid">
+      <a class="tile" href="dienst-starten.html">
+        <img src="dienst-starten.png" alt="Dienst starten">
+        <div class="tile-label">Dienst starten</div>
+      </a>
 
-<a class="button" href="https://what3words.com">
-    <img src="https://via.placeholder.com/160">
-</a>
+      <a class="tile" href="im-einsatz.html">
+        <img src="im-einsatz.png" alt="Im Einsatz">
+        <div class="tile-label">Im Einsatz</div>
+      </a>
 
-<a class="button" href="https://www.bayernatlas.de">
-    <img src="https://via.placeholder.com/160">
-</a>
+      <a class="tile" href="nach-dem-einsatz.html">
+        <img src="nach-dem-einsatz.png" alt="Nach dem Einsatz">
+        <div class="tile-label">Nach dem<br>Einsatz</div>
+      </a>
 
-<a class="button" href="https://www.bayerninfo.de">
-    <img src="https://via.placeholder.com/160">
-</a>
+      <a class="tile" href="wachaufgaben.html">
+        <img src="wachaufgaben.png" alt="Wachaufgaben">
+        <div class="tile-label">Wachaufgaben</div>
+      </a>
 
-</div>
+      <a class="tile" href="rufnummern.html">
+        <img src="rufnummern.png" alt="Rufnummern">
+        <div class="tile-label">Rufnummern</div>
+      </a>
 
+      <a class="tile" href="defekt-stoerung.html">
+        <img src="defekt-stoerung.png" alt="Defekt/Störung">
+        <div class="tile-label">Defekt/Störung</div>
+      </a>
+
+      <a class="tile" href="fahrzeuge-werkstatt.html">
+        <img src="fahrzeuge-werkstatt.png" alt="Fahrzeuge & Werkstatt">
+        <div class="tile-label">Fahrzeuge &<br>Werkstatt</div>
+      </a>
+
+      <a class="tile" href="organisation-anliegen.html">
+        <img src="organisation-anliegen.png" alt="Organisation & Anliegen">
+        <div class="tile-label">Organisation &<br>Anliegen</div>
+      </a>
+
+      <a class="tile" href="infoboard.html">
+        <img src="infoboard.png" alt="Infoboard">
+        <div class="tile-label">Infoboard</div>
+      </a>
+
+      <a class="tile" href="externe-links.html">
+        <img src="externe-links.png" alt="Externe Links">
+        <div class="tile-label">Externe Links</div>
+      </a>
+    </div>
+
+    <div class="footer-note">
+      <p><em>Hinweis: In diesem Portal werden teilweise Inhalte und grafische Elemente verwendet, die mithilfe von Künstlicher Intelligenz erstellt wurden. Alle Inhalte wurden vor Veröffentlichung fachlich geprüft. Trotz sorgfältiger Kontrolle wird keine Gewähr für Vollständigkeit und Aktualität übernommen. Maßgeblich sind die jeweils gültigen internen Vorgaben und Dienstanweisungen.</em></p>
+      <p><em>Das RD-Portal ist ausschließlich für den internen Dienstgebrauch bestimmt. Eine Weitergabe von Inhalten, Zugangsdaten oder Abbildungen an Dritte ist untersagt.</em></p>
+    </div>
+  </div>
 </body>
 </html>
